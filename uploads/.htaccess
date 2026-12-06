@@ -1,0 +1,5 @@
+# Sécurité : aucun script ne doit pouvoir s'exécuter dans le dossier des photos envoyées
+<FilesMatch "\.(php|phtml|php\d|phar|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes

@@ -1,0 +1,2 @@
+# Sécurité : le script SQL et la liste des comptes ne doivent pas être téléchargeables depuis le site
+Require all denied
